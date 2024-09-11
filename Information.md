@@ -1,4 +1,4 @@
-![](https://imgur.com/f43GEYX.png)
+![](https://imgur.com/2tTUbF8.png)
 --
 ## 🪙 What is PlayerPoints?
 PlayerPoints is a currency Minecraft plugin, adding the ability to manager points for every player, with SQLite and MySQL database support.<br>
