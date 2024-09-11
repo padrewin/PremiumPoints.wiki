@@ -1,4 +1,4 @@
-
+![](https://imgur.com/uWERpwa.png)
 # How to Create a MySQL Database and Connect to It
 
 ## Step 1: Create the Database
