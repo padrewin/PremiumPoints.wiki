@@ -2,7 +2,7 @@
 --
 ## 🪙 What is PlayerPoints?
 PlayerPoints is a currency Minecraft plugin, adding the ability to manager points for every players.<br>
-This plugin is supporting **SQLite **and **MySQL **database. Default will be SQLite but can be edited in `config.yml` file.
+This plugin is supporting **SQLite** and **MySQL** database. Default will be SQLite but can be edited in `config.yml` file.
 
 ## 🛡️ SUPPORT
 If you need any help with PlayerPoints plugin, including any questions bugs or just chatting, join our [Discord server](https://discord.colddev.dev). Support is granted through Discord faster than anywhere else.
