@@ -13,6 +13,7 @@ If you need any help with PlayerPoints plugin, including any questions bugs or j
 3. Put the `.jar` file in your `~/plugins` folder.
 4. Start up the server.
 After finishing these steps, you should be able to see `~/plugins/PlayerPoints` directory, which contains all files that may interest you.
+After installation, you might also find a new folder named `ColdDev`. **DO NOT** delete that. This is the "structure" of PlayerPoints plugin where SQLite files are stored, **also is the plugin that check for any update**.
 
 ## ❌ Dependencies
 None! This plugin support Vauld and PlaceholderAPI. Hook for Vault is disabled by default but can be enabled later in `config.yml` file.
