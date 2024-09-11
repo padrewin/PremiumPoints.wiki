@@ -6,3 +6,7 @@
 ### 🪙 **PlayerPointsAPI**
 
 * [PlayerPointsAPI to hook your plugin into PlayerPoints plugin](https://github.com/padrewin/PlayerPoints/wiki/PlayerPoints-API)
+
+### 💻 **Database setup**
+
+* [Setup and configure MySQL database for PlayerPoints plugin](https://github.com/padrewin/PlayerPoints/wiki/MySQL-database)
