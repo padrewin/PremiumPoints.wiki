@@ -1,4 +1,4 @@
-![](https://imgur.com/yavYTAV.png)
+![](https://imgur.com/f43GEYX.png)
 ## [Home](https://github.com/padrewin/PlayerPoints/wiki)
 ### ℹ️ **Information**
 
