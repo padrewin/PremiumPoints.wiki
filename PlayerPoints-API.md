@@ -1,4 +1,4 @@
-![](https://imgur.com/f43GEYX.png)
+![](https://imgur.com/WEVsgDd.png)
 --
 * You can use PlayerPointsAPI to hook your plugin into it.<br>
 * This API is good to use since `org.black_ixx`'s API (_original creator_) is proxied in `dev.padrewin`.<br>
