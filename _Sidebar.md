@@ -1,0 +1,8 @@
+## [Home](https://github.com/padrewin/PlayerPoints/wiki)
+### ℹ️ **Information**
+
+* [Here you can find any (_hopefully_) needed information about PlayerPoints](https://github.com/padrewin/PlayerPoints/wiki/Information)
+
+### 🪙 **PlayerPointsAPI**
+
+* [PlayerPointsAPI to hook your plugin into PlayerPoints plugin](https://github.com/padrewin/PlayerPoints/wiki/PlayerPoints-API)
