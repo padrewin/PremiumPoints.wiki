@@ -11,3 +11,7 @@
 ### 💻 **Database setup**
 
 * [Setup and configure MySQL database for PlayerPoints plugin](https://github.com/padrewin/PlayerPoints/wiki/MySQL-database)
+
+### 🔁 **`MySQL` and `SQLite` database migration**
+
+* [**Migrate** MySQL and SQLite database for PlayerPoints plugin](https://github.com/padrewin/PlayerPoints/wiki/MySQL-and-SQLite-database-migration)
