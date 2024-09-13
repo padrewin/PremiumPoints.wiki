@@ -13,4 +13,4 @@
 
 ### 🔁 **`MySQL` and `SQLite` database migration**
 
-* [**Migrate** MySQL and SQLite database for PlayerPoints plugin](https://github.com/padrewin/PlayerPoints/wiki/MySQL-database)
+* [**Migrate** MySQL and SQLite database for PlayerPoints plugin](https://github.com/padrewin/PlayerPoints/wiki/MySQL-and-SQLite-database-migration)
