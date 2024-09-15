@@ -1,16 +1,17 @@
-## [Home](https://github.com/padrewin/PlayerPoints/wiki)
+![](https://imgur.com/BdFxwhX.png)
+## [Home](https://github.com/padrewin/PremiumPoints/wiki)
 ### ℹ️ **Information**
 
-* [Here you can find any (_hopefully_) needed information about PlayerPoints](https://github.com/padrewin/PlayerPoints/wiki/Information)
+* [Here you can find any (_hopefully_) needed information about PremiumPoints](https://github.com/padrewin/PremiumPoints/wiki/Information)
 
-### 🪙 **PlayerPointsAPI**
+### 🪙 **PremiumPointsAPI**
 
-* [PlayerPointsAPI to hook your plugin into PlayerPoints plugin](https://github.com/padrewin/PlayerPoints/wiki/PlayerPoints-API)
+* [PremiumPointsAPI to hook your plugin into PremiumPoints plugin](https://github.com/padrewin/PremiumPoints/wiki/PremiumPoints-API)
 
 ### 💻 **Database setup**
 
-* [Setup and configure MySQL database for PlayerPoints plugin](https://github.com/padrewin/PlayerPoints/wiki/MySQL-database)
+* [Setup and configure MySQL database for PremiumPoints plugin](https://github.com/padrewin/PremiumPoints/wiki/MySQL-database)
 
 ### 🔁 **`MySQL` and `SQLite` database migration**
 
-* [**Migrate** MySQL and SQLite database for PlayerPoints plugin](https://github.com/padrewin/PlayerPoints/wiki/MySQL-and-SQLite-database-migration)
+* [**Migrate** MySQL and SQLite database for PremiumPoints plugin](https://github.com/padrewin/PremiumPoints/wiki/MySQL-and-SQLite-database-migration)
