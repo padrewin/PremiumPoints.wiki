@@ -1,4 +1,4 @@
-![](https://imgur.com/BdFxwhX.png)
+![](https://imgur.com/DteeCCj.png)
 ## [Home](https://github.com/padrewin/PremiumPoints/wiki)
 ### ℹ️ **Information**
 
