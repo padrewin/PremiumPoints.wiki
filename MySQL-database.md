@@ -1,9 +1,9 @@
-![](https://imgur.com/uWERpwa.png)
+![](https://imgur.com/YJ15jBk.png)
 # How to Create a MySQL Database and Connect to It
 
 ## Step 1: Create the Database
 
-To create a MySQL database for use with PlayerPoints or any other plugin, follow these steps:
+To create a MySQL database for use with PremiumPoints or any other plugin, follow these steps:
 
 ### 1.1 Log into MySQL as root
 
@@ -88,4 +88,4 @@ EXIT;
 mysqldump -u root -p playerpoints > playerpoints.sql
 ```
 
-Now your MySQL database is ready, and you can use it with PlayerPoints or other plugins. Make sure to update your plugin configuration to point to the new database and use the password you've set.
+Now your MySQL database is ready, and you can use it with PremiumPoints or other plugins. Make sure to update your plugin configuration to point to the new database and use the password you've set.
