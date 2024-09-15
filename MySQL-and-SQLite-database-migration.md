@@ -1,6 +1,6 @@
-![](https://imgur.com/6GfHxC9.png)<br>
-How to Migrate from Rosewood's PlayerPoints to Cold Development PlayerPoints **(SQLite & MySQL)**
-### This guide will help you migrate your PlayerPoints data from Rosewood's plugin to the new version by Cold Development, whether you're using SQLite or MySQL.<br>
+![](https://imgur.com/s7gXXI2.png)<br>
+How to Migrate from Rosewood's PlayerPoints to Cold Development PremiumPoints **(SQLite & MySQL)**
+### This guide will help you migrate your PlayerPoints data from Rosewood's plugin to the new version of PremiumPoints by Cold Development, whether you're using SQLite or MySQL.<br>
 > [!WARNING]
 > Follow the steps carefully to ensure a smooth migration.
 
@@ -14,13 +14,13 @@ On your server, execute the following command to export your **PlayerPoints** da
 - delete the old plugin
 - stop the server
 - navigate to your server’s `~/plugins` folder and delete the PlayerPoints folder and the PlayerPoints.jar file created by Rosewood Development
-- install Cold Development’s PlayerPoints
-- download the new ``PlayerPoints.jar`` from Cold Development's plugin
+- install Cold Development’s PremiumPoints
+- download the new ``PremiumPoints.jar`` from Cold Development's plugin
 - drag and drop the file into your server's plugins folder
-- start the server. This will generate a new PlayerPoints folder
+- start the server. This will generate a PremiumPoints folder
 
 ### Restore the exported data:
-- drag and drop the saved `storage.yml` file into the new `~/plugins/PlayerPoints` folder
+- drag and drop the saved `storage.yml` file into the new `~/plugins/PremiumPoints` folder
 
 ### Import the Data:
 - on your server, use the following command to start the import process:
@@ -30,7 +30,7 @@ On your server, execute the following command to export your **PlayerPoints** da
 ### **Success!**
 
 > [!NOTE]
-> Your SQLite database has been successfully migrated to Cold Development’s PlayerPoints.
+> Your SQLite database has been successfully migrated to Cold Development’s PremiumPoints.
 
 ***
 
@@ -79,21 +79,21 @@ mysql-settings:
 ### Delete the old plugin:
 - stop the server
 - delete the `~/plugins/PlayerPoints` folder and `PlayerPoints.jar` created by Rosewood Development
-- install Cold Development’s PlayerPoints
-- download Cold Development’s `PlayerPoints.jar` and place it in your server's `~/plugins` folder
-- start the server to generate a new `~/plugins/PlayerPoints` folder
+- install Cold Development’s PremiumPoints
+- download Cold Development’s `PremiumPoints.jar` and place it in your server's `~/plugins` folder
+- start the server to generate `~/plugins/PremiumPoints` folder
 - apply the MySQL configuration
-- navigate to `~/plugins/PlayerPoints/config.yml`
+- navigate to `~/plugins/PremiumPoints/config.yml`
 - paste your saved MySQL configuration into the new `config.yml` under the `MySQL` section
 - restart the server
 - after saving the `config.yml` file, restart your server
-- the `PlayerPoints` plugin will now connect to your `MySQL database`<br>
+- the `PremiumPoints` plugin will now connect to your `MySQL database`<br>
 ### **Success!**
 
 > [!NOTE]
-> Your MySQL database has been successfully migrated to Cold Development’s PlayerPoints.<br>
+> Your MySQL database has been successfully migrated to Cold Development’s PremiumPoints.<br>
 
 
 ***
 > [!TIP]
->With these steps, you can easily migrate your PlayerPoints data, whether you're using SQLite or MySQL, from Rosewood's plugin to Cold Development's updated version.
+>With these steps, you can easily migrate your PremiumPoints data, whether you're using SQLite or MySQL, from Rosewood's plugin to Cold Development's PremiumPoints plugin.
