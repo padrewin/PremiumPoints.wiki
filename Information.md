@@ -17,4 +17,4 @@ After finishing these steps, you should be able to see `~/plugins/PremiumPoints`
 ### After installation, you might also find a new folder named `ColdDev`. **DO NOT** delete that. This is the "structure" of PremiumPoints plugin where SQLite files are stored, **also is the plugin that check for any update**.
 
 ## 🤝 Dependencies
-None! This plugin support Vauld and PlaceholderAPI. Hook for Vault is disabled by default but can be enabled later in `config.yml` file.
+None! This plugin support Vault and PlaceholderAPI. Hook for Vault is disabled by default but can be enabled later in `config.yml` file.
